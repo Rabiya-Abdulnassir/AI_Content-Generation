@@ -1,1 +1,6 @@
 
+{"timestamp": "2026-11-26T19:23:11.970024+00:00", "stage": "narration", "status": "completed", "details": {"model": "gemini-3.8-flash-tts", "voice": "Kore", "scenes": 8, "cache_hits": 7, "duration_seconds": 70.0}}
+{"timestamp": "2026-11-26T19:27:14.888793+00:00", "stage": "keyframes", "status": "completed", "details": {"generated_or_checked": 1, "model": "@cf/black-forest-labs/flux-1-schnell"}}
+{"timestamp": "2026-11-26T19:28:23.624348+00:00", "stage": "keyframes", "status": "completed", "details": {"generated_or_checked": 8, "model": "@cf/black-forest-labs/flux-1-schnell"}}
+{"timestamp": "2026-11-26T19:30:07.355498+00:00", "stage": "music", "status": "completed", "details": {"duration_seconds": 70, "style": "original pentatonic-inspired documentary score"}}
+{"timestamp": "2026-11-26T19:49:38.688155+00:00", "stage": "keyframes", "status": "completed", "details": {"generated_or_checked": 1, "model": "@cf/black-forest-labs/flux-1-schnell"}}

@@ -1,0 +1,34 @@
+{
+  "1": {
+    "hash": "6437e9fb50252701e9f2b6855586103ea6576fc8277ebbe060c6e374595c723e",
+    "audio_file": "outputs\\narration\\shot_01.wav"
+  },
+  "2": {
+    "hash": "a147416d9a9adf4007bcdc71cd5bcf9d7b7a66545635e078c07258f169330aac",
+    "audio_file": "outputs\\narration\\shot_02.wav"
+  },
+  "3": {
+    "hash": "b84a48dc417ef6ad93a631576e503e9537c6c6d41d24a12ec18b0bb9dbd6b6b9",
+    "audio_file": "outputs\\narration\\shot_03.wav"
+  },
+  "4": {
+    "hash": "7360f63080a2bb305a70541370aec8f0be9d55e0559bc7676ff4aff9ef00586d",
+    "audio_file": "outputs\\narration\\shot_04.wav"
+  },
+  "5": {
+    "hash": "5430ba6a77dfd9d02d94919776b6ada29f2da3079fd980b20908b4d0c5878057",
+    "audio_file": "outputs\\narration\\shot_05.wav"
+  },
+  "6": {
+    "hash": "9cb2dcf020e49a5eaad9539af512482c250f7d602c1b69f8a8491d0284b73213",
+    "audio_file": "outputs\\narration\\shot_06.wav"
+  },
+  "7": {
+    "hash": "1c6fa7558edebaa04c3601ed6bef4b349b8724d5cc757d129ea2b49f02be4f64",
+    "audio_file": "outputs\\narration\\shot_07.wav"
+  },
+  "8": {
+    "hash": "3b42f2262be4f20abcdd5defc4344a61e977ae66278ca520af41cf333f90713f",
+    "audio_file": "outputs\\narration\\shot_08.wav"
+  }
+}
