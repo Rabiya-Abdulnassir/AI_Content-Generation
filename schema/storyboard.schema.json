@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "title",
+    "aspect_ratios",
+    "total_duration_seconds",
+    "shots"
+  ],
+  "properties": {
+    "title": {"type": "string"},
+    "aspect_ratios": {
+      "type": "array",
+      "items": {"enum": ["16:9", "9:16"]}
+    },
+    "total_duration_seconds": {"type": "integer"},
+    "style": {"type": "string"},
+    "shots": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["id", "duration", "narration", "visual"],
+        "properties": {
+          "id": {"type": "integer"},
+          "duration": {"type": "integer", "minimum": 1},
+          "narration": {"type": "string"},
+          "visual": {"type": "string"}
+        }
+      }
+    }
+  }
+}

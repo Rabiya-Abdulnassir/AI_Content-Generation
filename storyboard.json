@@ -1,0 +1,56 @@
+{
+  "title": "Heritage: Stories That Connect Us",
+  "aspect_ratios": ["16:9", "9:16"],
+  "total_duration_seconds": 70,
+  "style": "Cinematic documentary, warm natural light, realistic historical atmosphere",
+  "shots": [
+    {
+      "id": 1,
+      "duration": 8,
+      "narration": "Every heritage begins with a story.",
+      "visual": "A beautiful historic landscape at sunrise."
+    },
+    {
+      "id": 2,
+      "duration": 9,
+      "narration": "Stories passed from one generation to another.",
+      "visual": "An elder sharing a story with children."
+    },
+    {
+      "id": 3,
+      "duration": 8,
+      "narration": "Traditions preserve our identity.",
+      "visual": "Traditional craftsmanship and cultural objects."
+    },
+    {
+      "id": 4,
+      "duration": 9,
+      "narration": "Our architecture reflects the wisdom of the past.",
+      "visual": "Historic architecture and intricate details."
+    },
+    {
+      "id": 5,
+      "duration": 9,
+      "narration": "Music and dance bring communities together.",
+      "visual": "Traditional musicians and dancers."
+    },
+    {
+      "id": 6,
+      "duration": 9,
+      "narration": "Every generation has a role in protecting heritage.",
+      "visual": "Young people learning traditional skills."
+    },
+    {
+      "id": 7,
+      "duration": 9,
+      "narration": "Preserving the past inspires the future.",
+      "visual": "A heritage site surrounded by a modern community."
+    },
+    {
+      "id": 8,
+      "duration": 9,
+      "narration": "Our heritage. Our identity. Our responsibility.",
+      "visual": "Cinematic closing shot with space for end card."
+    }
+  ]
+}
